@@ -1,0 +1,2 @@
+INFORMATION SECURITY POLICY
+Employees must use strong passwords, keep credentials confidential, and enable multi-factor authentication where provided. Company data must be stored only in approved systems. Suspected phishing, lost devices, unauthorized access, or other security incidents must be reported promptly to the IT service desk. Confidential information must not be shared with unauthorized people.

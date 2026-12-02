@@ -1,0 +1,15 @@
+{"question": "How many casual leaves do employees receive?", "answer": "Employees receive 12 casual leaves per calendar year.", "source": "leave_policy.txt", "page": 1, "answerable": true, "type": "simple"}
+{"question": "Can unused casual leave be carried forward?", "answer": "Unused casual leave is not carried forward.", "source": "leave_policy.txt", "page": 1, "answerable": true, "type": "simple"}
+{"question": "How should employees request casual leave?", "answer": "Casual leave requests should be submitted to the reporting manager.", "source": "leave_policy.txt", "page": 1, "answerable": true, "type": "simple"}
+{"question": "What is the attendance policy?", "answer": "Employees must follow the company's attendance and reporting procedures.", "source": "attendance_policy.txt", "page": 1, "answerable": true, "type": "simple"}
+{"question": "What is the remote work policy?", "answer": "Remote work requires manager approval and compliance with company security rules.", "source": "remote_work_policy.txt", "page": 1, "answerable": true, "type": "simple"}
+{"question": "How do employees claim reimbursement?", "answer": "Employees submit reimbursement claims with valid supporting receipts.", "source": "reimbursement_policy.txt", "page": 1, "answerable": true, "type": "simple"}
+{"question": "What is required before business travel?", "answer": "Business travel must be approved by the reporting manager.", "source": "travel_policy.txt", "page": 1, "answerable": true, "type": "simple"}
+{"question": "What are the password security rules?", "answer": "Employees must use strong passwords and protect their credentials.", "source": "information_security.txt", "page": 1, "answerable": true, "type": "simple"}
+{"question": "What benefits are available to employees?", "answer": "Employee benefits include the programs described in the benefits policy.", "source": "employee_benefits.txt", "page": 1, "answerable": true, "type": "multi"}
+{"question": "How does the performance review process work?", "answer": "Performance is reviewed through a scheduled feedback and evaluation cycle.", "source": "performance_policy.txt", "page": 1, "answerable": true, "type": "multi"}
+{"question": "What should an employee do after a security incident?", "answer": "Employees should report suspected security incidents promptly to the designated IT contact.", "source": "information_security.txt", "page": 1, "answerable": true, "type": "multi"}
+{"question": "What approvals and documents are needed for reimbursement?", "answer": "Claims require appropriate approval and supporting receipts.", "source": "reimbursement_policy.txt", "page": 1, "answerable": true, "type": "multi"}
+{"question": "Who won the 2022 football world cup?", "answer": "", "source": "", "page": 0, "answerable": false, "type": "unanswerable"}
+{"question": "What is the CEO's personal phone number?", "answer": "", "source": "", "page": 0, "answerable": false, "type": "unanswerable"}
+{"question": "What is tomorrow's weather in Chennai?", "answer": "", "source": "", "page": 0, "answerable": false, "type": "unanswerable"}

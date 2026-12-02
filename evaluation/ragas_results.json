@@ -1,0 +1,267 @@
+[
+  {
+    "question": "How many casual leaves do employees receive?",
+    "answer": "LEAVE POLICY Employees receive 12 casual leaves per calendar year. [Source: leave_policy.txt, Page 1]",
+    "contexts": [
+      "LEAVE POLICY Employees receive 12 casual leaves per calendar year. Casual leave requests should be submitted to the reporting manager before the leave whenever possible. Unused casual leave is not carried forward to the next calendar year. Employees should record approved leave in the HR portal. Emergency leave should be communicated to the manager as soon as practical.",
+      "REIMBURSEMENT POLICY Employees may submit eligible business expense reimbursement claims through the finance portal. Claims must include valid itemized receipts and a business purpose. The reporting manager must approve the claim before finance processes it. Personal expenses are not reimbursable. Employees should submit claims within 30 days of the expense date.",
+      "ATTENDANCE POLICY Employees are expected to follow their assigned work schedule and record attendance using the approved attendance system. Late arrival or an early departure should be informed to the reporting manager. Attendance corrections must be requested through HR with the relevant explanation. Managers review attendance exceptions periodically.",
+      "EMPLOYEE BENEFITS POLICY Eligible employees may participate in the health insurance and wellness programs offered by the company. Benefit eligibility, coverage limits, dependent enrollment and effective dates are governed by the current plan documents issued by HR. Employees should contact HR for enrollment changes or questions about coverage. Benefits may differ by employee category."
+    ],
+    "ground_truth": "Employees receive 12 casual leaves per calendar year.",
+    "answerable": true,
+    "expected_source": "leave_policy.txt",
+    "actual_sources": [
+      "leave_policy.txt",
+      "reimbursement_policy.txt",
+      "attendance_policy.txt",
+      "employee_benefits.txt"
+    ]
+  },
+  {
+    "question": "Can unused casual leave be carried forward?",
+    "answer": "Unused casual leave is not carried forward to the next calendar year. [Source: leave_policy.txt, Page 1]",
+    "contexts": [
+      "LEAVE POLICY Employees receive 12 casual leaves per calendar year. Casual leave requests should be submitted to the reporting manager before the leave whenever possible. Unused casual leave is not carried forward to the next calendar year. Employees should record approved leave in the HR portal. Emergency leave should be communicated to the manager as soon as practical.",
+      "ATTENDANCE POLICY Employees are expected to follow their assigned work schedule and record attendance using the approved attendance system. Late arrival or an early departure should be informed to the reporting manager. Attendance corrections must be requested through HR with the relevant explanation. Managers review attendance exceptions periodically.",
+      "REMOTE WORK POLICY Remote work requires prior approval from the reporting manager. Employees working remotely must remain available during agreed working hours, attend scheduled meetings, and protect company information. Public Wi-Fi should not be used for confidential work unless an approved secure connection is active. The manager may review remote work arrangements based on business needs.",
+      "REIMBURSEMENT POLICY Employees may submit eligible business expense reimbursement claims through the finance portal. Claims must include valid itemized receipts and a business purpose. The reporting manager must approve the claim before finance processes it. Personal expenses are not reimbursable. Employees should submit claims within 30 days of the expense date."
+    ],
+    "ground_truth": "Unused casual leave is not carried forward.",
+    "answerable": true,
+    "expected_source": "leave_policy.txt",
+    "actual_sources": [
+      "leave_policy.txt",
+      "attendance_policy.txt",
+      "remote_work_policy.txt",
+      "reimbursement_policy.txt"
+    ]
+  },
+  {
+    "question": "How should employees request casual leave?",
+    "answer": "LEAVE POLICY Employees receive 12 casual leaves per calendar year. [Source: leave_policy.txt, Page 1]",
+    "contexts": [
+      "LEAVE POLICY Employees receive 12 casual leaves per calendar year. Casual leave requests should be submitted to the reporting manager before the leave whenever possible. Unused casual leave is not carried forward to the next calendar year. Employees should record approved leave in the HR portal. Emergency leave should be communicated to the manager as soon as practical.",
+      "ATTENDANCE POLICY Employees are expected to follow their assigned work schedule and record attendance using the approved attendance system. Late arrival or an early departure should be informed to the reporting manager. Attendance corrections must be requested through HR with the relevant explanation. Managers review attendance exceptions periodically.",
+      "TRAVEL POLICY Business travel must be approved by the reporting manager before tickets or accommodation are booked. Employees should use approved travel vendors where available and select reasonable cost options. Travel expense claims require itemized receipts and must follow the reimbursement policy. Changes to approved travel plans should be communicated to the manager.",
+      "PERFORMANCE POLICY Employee performance is reviewed through a scheduled feedback and evaluation cycle. Managers discuss goals, achievements, development areas and support needs with employees. Employees are encouraged to maintain evidence of completed work and request feedback throughout the year. Final ratings and any related decisions follow the company's approved HR process."
+    ],
+    "ground_truth": "Casual leave requests should be submitted to the reporting manager.",
+    "answerable": true,
+    "expected_source": "leave_policy.txt",
+    "actual_sources": [
+      "leave_policy.txt",
+      "attendance_policy.txt",
+      "travel_policy.txt",
+      "performance_policy.txt"
+    ]
+  },
+  {
+    "question": "What is the attendance policy?",
+    "answer": "ATTENDANCE POLICY Employees are expected to follow their assigned work schedule and record attendance using the approved attendance system. [Source: attendance_policy.txt, Page 1]",
+    "contexts": [
+      "ATTENDANCE POLICY Employees are expected to follow their assigned work schedule and record attendance using the approved attendance system. Late arrival or an early departure should be informed to the reporting manager. Attendance corrections must be requested through HR with the relevant explanation. Managers review attendance exceptions periodically.",
+      "PERFORMANCE POLICY Employee performance is reviewed through a scheduled feedback and evaluation cycle. Managers discuss goals, achievements, development areas and support needs with employees. Employees are encouraged to maintain evidence of completed work and request feedback throughout the year. Final ratings and any related decisions follow the company's approved HR process.",
+      "REMOTE WORK POLICY Remote work requires prior approval from the reporting manager. Employees working remotely must remain available during agreed working hours, attend scheduled meetings, and protect company information. Public Wi-Fi should not be used for confidential work unless an approved secure connection is active. The manager may review remote work arrangements based on business needs.",
+      "EMPLOYEE BENEFITS POLICY Eligible employees may participate in the health insurance and wellness programs offered by the company. Benefit eligibility, coverage limits, dependent enrollment and effective dates are governed by the current plan documents issued by HR. Employees should contact HR for enrollment changes or questions about coverage. Benefits may differ by employee category."
+    ],
+    "ground_truth": "Employees must follow the company's attendance and reporting procedures.",
+    "answerable": true,
+    "expected_source": "attendance_policy.txt",
+    "actual_sources": [
+      "attendance_policy.txt",
+      "performance_policy.txt",
+      "remote_work_policy.txt",
+      "employee_benefits.txt"
+    ]
+  },
+  {
+    "question": "What is the remote work policy?",
+    "answer": "REMOTE WORK POLICY Remote work requires prior approval from the reporting manager. [Source: remote_work_policy.txt, Page 1]",
+    "contexts": [
+      "REMOTE WORK POLICY Remote work requires prior approval from the reporting manager. Employees working remotely must remain available during agreed working hours, attend scheduled meetings, and protect company information. Public Wi-Fi should not be used for confidential work unless an approved secure connection is active. The manager may review remote work arrangements based on business needs.",
+      "ARCHIVED REMOTE WORK POLICY (2022)\\nThis archived policy allowed remote work under the manager approval process in effect during 2022. It has been superseded and should not be used for current employee guidance.\\n",
+      "ATTENDANCE POLICY Employees are expected to follow their assigned work schedule and record attendance using the approved attendance system. Late arrival or an early departure should be informed to the reporting manager. Attendance corrections must be requested through HR with the relevant explanation. Managers review attendance exceptions periodically.",
+      "PERFORMANCE POLICY Employee performance is reviewed through a scheduled feedback and evaluation cycle. Managers discuss goals, achievements, development areas and support needs with employees. Employees are encouraged to maintain evidence of completed work and request feedback throughout the year. Final ratings and any related decisions follow the company's approved HR process."
+    ],
+    "ground_truth": "Remote work requires manager approval and compliance with company security rules.",
+    "answerable": true,
+    "expected_source": "remote_work_policy.txt",
+    "actual_sources": [
+      "remote_work_policy.txt",
+      "archived_remote_work_policy.txt",
+      "attendance_policy.txt",
+      "performance_policy.txt"
+    ]
+  },
+  {
+    "question": "How do employees claim reimbursement?",
+    "answer": "REIMBURSEMENT POLICY Employees may submit eligible business expense reimbursement claims through the finance portal. [Source: reimbursement_policy.txt, Page 1]",
+    "contexts": [
+      "REIMBURSEMENT POLICY Employees may submit eligible business expense reimbursement claims through the finance portal. Claims must include valid itemized receipts and a business purpose. The reporting manager must approve the claim before finance processes it. Personal expenses are not reimbursable. Employees should submit claims within 30 days of the expense date.",
+      "TRAVEL POLICY Business travel must be approved by the reporting manager before tickets or accommodation are booked. Employees should use approved travel vendors where available and select reasonable cost options. Travel expense claims require itemized receipts and must follow the reimbursement policy. Changes to approved travel plans should be communicated to the manager.",
+      "EMPLOYEE BENEFITS POLICY Eligible employees may participate in the health insurance and wellness programs offered by the company. Benefit eligibility, coverage limits, dependent enrollment and effective dates are governed by the current plan documents issued by HR. Employees should contact HR for enrollment changes or questions about coverage. Benefits may differ by employee category.",
+      "LEAVE POLICY Employees receive 12 casual leaves per calendar year. Casual leave requests should be submitted to the reporting manager before the leave whenever possible. Unused casual leave is not carried forward to the next calendar year. Employees should record approved leave in the HR portal. Emergency leave should be communicated to the manager as soon as practical."
+    ],
+    "ground_truth": "Employees submit reimbursement claims with valid supporting receipts.",
+    "answerable": true,
+    "expected_source": "reimbursement_policy.txt",
+    "actual_sources": [
+      "reimbursement_policy.txt",
+      "travel_policy.txt",
+      "employee_benefits.txt",
+      "leave_policy.txt"
+    ]
+  },
+  {
+    "question": "What is required before business travel?",
+    "answer": "TRAVEL POLICY Business travel must be approved by the reporting manager before tickets or accommodation are booked. [Source: travel_policy.txt, Page 1]",
+    "contexts": [
+      "TRAVEL POLICY Business travel must be approved by the reporting manager before tickets or accommodation are booked. Employees should use approved travel vendors where available and select reasonable cost options. Travel expense claims require itemized receipts and must follow the reimbursement policy. Changes to approved travel plans should be communicated to the manager.",
+      "REMOTE WORK POLICY Remote work requires prior approval from the reporting manager. Employees working remotely must remain available during agreed working hours, attend scheduled meetings, and protect company information. Public Wi-Fi should not be used for confidential work unless an approved secure connection is active. The manager may review remote work arrangements based on business needs.",
+      "REIMBURSEMENT POLICY Employees may submit eligible business expense reimbursement claims through the finance portal. Claims must include valid itemized receipts and a business purpose. The reporting manager must approve the claim before finance processes it. Personal expenses are not reimbursable. Employees should submit claims within 30 days of the expense date.",
+      "LEAVE POLICY Employees receive 12 casual leaves per calendar year. Casual leave requests should be submitted to the reporting manager before the leave whenever possible. Unused casual leave is not carried forward to the next calendar year. Employees should record approved leave in the HR portal. Emergency leave should be communicated to the manager as soon as practical."
+    ],
+    "ground_truth": "Business travel must be approved by the reporting manager.",
+    "answerable": true,
+    "expected_source": "travel_policy.txt",
+    "actual_sources": [
+      "travel_policy.txt",
+      "remote_work_policy.txt",
+      "reimbursement_policy.txt",
+      "leave_policy.txt"
+    ]
+  },
+  {
+    "question": "What are the password security rules?",
+    "answer": "INFORMATION SECURITY POLICY Employees must use strong passwords, keep credentials confidential, and enable multi-factor authentication where provided. [Source: information_security.txt, Page 1]",
+    "contexts": [
+      "INFORMATION SECURITY POLICY Employees must use strong passwords, keep credentials confidential, and enable multi-factor authentication where provided. Company data must be stored only in approved systems. Suspected phishing, lost devices, unauthorized access, or other security incidents must be reported promptly to the IT service desk. Confidential information must not be shared with unauthorized people.",
+      "REMOTE WORK POLICY Remote work requires prior approval from the reporting manager. Employees working remotely must remain available during agreed working hours, attend scheduled meetings, and protect company information. Public Wi-Fi should not be used for confidential work unless an approved secure connection is active. The manager may review remote work arrangements based on business needs.",
+      "ATTENDANCE POLICY Employees are expected to follow their assigned work schedule and record attendance using the approved attendance system. Late arrival or an early departure should be informed to the reporting manager. Attendance corrections must be requested through HR with the relevant explanation. Managers review attendance exceptions periodically.",
+      "PERFORMANCE POLICY Employee performance is reviewed through a scheduled feedback and evaluation cycle. Managers discuss goals, achievements, development areas and support needs with employees. Employees are encouraged to maintain evidence of completed work and request feedback throughout the year. Final ratings and any related decisions follow the company's approved HR process."
+    ],
+    "ground_truth": "Employees must use strong passwords and protect their credentials.",
+    "answerable": true,
+    "expected_source": "information_security.txt",
+    "actual_sources": [
+      "information_security.txt",
+      "remote_work_policy.txt",
+      "attendance_policy.txt",
+      "performance_policy.txt"
+    ]
+  },
+  {
+    "question": "What benefits are available to employees?",
+    "answer": "EMPLOYEE BENEFITS POLICY Eligible employees may participate in the health insurance and wellness programs offered by the company. [Source: employee_benefits.txt, Page 1]",
+    "contexts": [
+      "EMPLOYEE BENEFITS POLICY Eligible employees may participate in the health insurance and wellness programs offered by the company. Benefit eligibility, coverage limits, dependent enrollment and effective dates are governed by the current plan documents issued by HR. Employees should contact HR for enrollment changes or questions about coverage. Benefits may differ by employee category.",
+      "REMOTE WORK POLICY Remote work requires prior approval from the reporting manager. Employees working remotely must remain available during agreed working hours, attend scheduled meetings, and protect company information. Public Wi-Fi should not be used for confidential work unless an approved secure connection is active. The manager may review remote work arrangements based on business needs.",
+      "TRAVEL POLICY Business travel must be approved by the reporting manager before tickets or accommodation are booked. Employees should use approved travel vendors where available and select reasonable cost options. Travel expense claims require itemized receipts and must follow the reimbursement policy. Changes to approved travel plans should be communicated to the manager.",
+      "INFORMATION SECURITY POLICY Employees must use strong passwords, keep credentials confidential, and enable multi-factor authentication where provided. Company data must be stored only in approved systems. Suspected phishing, lost devices, unauthorized access, or other security incidents must be reported promptly to the IT service desk. Confidential information must not be shared with unauthorized people."
+    ],
+    "ground_truth": "Employee benefits include the programs described in the benefits policy.",
+    "answerable": true,
+    "expected_source": "employee_benefits.txt",
+    "actual_sources": [
+      "employee_benefits.txt",
+      "remote_work_policy.txt",
+      "travel_policy.txt",
+      "information_security.txt"
+    ]
+  },
+  {
+    "question": "How does the performance review process work?",
+    "answer": "PERFORMANCE POLICY Employee performance is reviewed through a scheduled feedback and evaluation cycle. [Source: performance_policy.txt, Page 1]",
+    "contexts": [
+      "PERFORMANCE POLICY Employee performance is reviewed through a scheduled feedback and evaluation cycle. Managers discuss goals, achievements, development areas and support needs with employees. Employees are encouraged to maintain evidence of completed work and request feedback throughout the year. Final ratings and any related decisions follow the company's approved HR process.",
+      "ATTENDANCE POLICY Employees are expected to follow their assigned work schedule and record attendance using the approved attendance system. Late arrival or an early departure should be informed to the reporting manager. Attendance corrections must be requested through HR with the relevant explanation. Managers review attendance exceptions periodically.",
+      "REMOTE WORK POLICY Remote work requires prior approval from the reporting manager. Employees working remotely must remain available during agreed working hours, attend scheduled meetings, and protect company information. Public Wi-Fi should not be used for confidential work unless an approved secure connection is active. The manager may review remote work arrangements based on business needs.",
+      "REIMBURSEMENT POLICY Employees may submit eligible business expense reimbursement claims through the finance portal. Claims must include valid itemized receipts and a business purpose. The reporting manager must approve the claim before finance processes it. Personal expenses are not reimbursable. Employees should submit claims within 30 days of the expense date."
+    ],
+    "ground_truth": "Performance is reviewed through a scheduled feedback and evaluation cycle.",
+    "answerable": true,
+    "expected_source": "performance_policy.txt",
+    "actual_sources": [
+      "performance_policy.txt",
+      "attendance_policy.txt",
+      "remote_work_policy.txt",
+      "reimbursement_policy.txt"
+    ]
+  },
+  {
+    "question": "What should an employee do after a security incident?",
+    "answer": "INFORMATION SECURITY POLICY Employees must use strong passwords, keep credentials confidential, and enable multi-factor authentication where provided. [Source: information_security.txt, Page 1]",
+    "contexts": [
+      "INFORMATION SECURITY POLICY Employees must use strong passwords, keep credentials confidential, and enable multi-factor authentication where provided. Company data must be stored only in approved systems. Suspected phishing, lost devices, unauthorized access, or other security incidents must be reported promptly to the IT service desk. Confidential information must not be shared with unauthorized people.",
+      "REMOTE WORK POLICY Remote work requires prior approval from the reporting manager. Employees working remotely must remain available during agreed working hours, attend scheduled meetings, and protect company information. Public Wi-Fi should not be used for confidential work unless an approved secure connection is active. The manager may review remote work arrangements based on business needs.",
+      "LEAVE POLICY Employees receive 12 casual leaves per calendar year. Casual leave requests should be submitted to the reporting manager before the leave whenever possible. Unused casual leave is not carried forward to the next calendar year. Employees should record approved leave in the HR portal. Emergency leave should be communicated to the manager as soon as practical.",
+      "REIMBURSEMENT POLICY Employees may submit eligible business expense reimbursement claims through the finance portal. Claims must include valid itemized receipts and a business purpose. The reporting manager must approve the claim before finance processes it. Personal expenses are not reimbursable. Employees should submit claims within 30 days of the expense date."
+    ],
+    "ground_truth": "Employees should report suspected security incidents promptly to the designated IT contact.",
+    "answerable": true,
+    "expected_source": "information_security.txt",
+    "actual_sources": [
+      "information_security.txt",
+      "remote_work_policy.txt",
+      "leave_policy.txt",
+      "reimbursement_policy.txt"
+    ]
+  },
+  {
+    "question": "What approvals and documents are needed for reimbursement?",
+    "answer": "REIMBURSEMENT POLICY Employees may submit eligible business expense reimbursement claims through the finance portal. [Source: reimbursement_policy.txt, Page 1]",
+    "contexts": [
+      "REIMBURSEMENT POLICY Employees may submit eligible business expense reimbursement claims through the finance portal. Claims must include valid itemized receipts and a business purpose. The reporting manager must approve the claim before finance processes it. Personal expenses are not reimbursable. Employees should submit claims within 30 days of the expense date.",
+      "TRAVEL POLICY Business travel must be approved by the reporting manager before tickets or accommodation are booked. Employees should use approved travel vendors where available and select reasonable cost options. Travel expense claims require itemized receipts and must follow the reimbursement policy. Changes to approved travel plans should be communicated to the manager.",
+      "EMPLOYEE BENEFITS POLICY Eligible employees may participate in the health insurance and wellness programs offered by the company. Benefit eligibility, coverage limits, dependent enrollment and effective dates are governed by the current plan documents issued by HR. Employees should contact HR for enrollment changes or questions about coverage. Benefits may differ by employee category.",
+      "REMOTE WORK POLICY Remote work requires prior approval from the reporting manager. Employees working remotely must remain available during agreed working hours, attend scheduled meetings, and protect company information. Public Wi-Fi should not be used for confidential work unless an approved secure connection is active. The manager may review remote work arrangements based on business needs."
+    ],
+    "ground_truth": "Claims require appropriate approval and supporting receipts.",
+    "answerable": true,
+    "expected_source": "reimbursement_policy.txt",
+    "actual_sources": [
+      "reimbursement_policy.txt",
+      "travel_policy.txt",
+      "employee_benefits.txt",
+      "remote_work_policy.txt"
+    ]
+  },
+  {
+    "question": "Who won the 2022 football world cup?",
+    "answer": "I don't have information on that.",
+    "contexts": [],
+    "ground_truth": "",
+    "answerable": false,
+    "expected_source": "",
+    "actual_sources": []
+  },
+  {
+    "question": "What is the CEO's personal phone number?",
+    "answer": "Personal expenses are not reimbursable. [Source: reimbursement_policy.txt, Page 1]",
+    "contexts": [
+      "PERFORMANCE POLICY Employee performance is reviewed through a scheduled feedback and evaluation cycle. Managers discuss goals, achievements, development areas and support needs with employees. Employees are encouraged to maintain evidence of completed work and request feedback throughout the year. Final ratings and any related decisions follow the company's approved HR process.",
+      "REIMBURSEMENT POLICY Employees may submit eligible business expense reimbursement claims through the finance portal. Claims must include valid itemized receipts and a business purpose. The reporting manager must approve the claim before finance processes it. Personal expenses are not reimbursable. Employees should submit claims within 30 days of the expense date.",
+      "REMOTE WORK POLICY Remote work requires prior approval from the reporting manager. Employees working remotely must remain available during agreed working hours, attend scheduled meetings, and protect company information. Public Wi-Fi should not be used for confidential work unless an approved secure connection is active. The manager may review remote work arrangements based on business needs.",
+      "INFORMATION SECURITY POLICY Employees must use strong passwords, keep credentials confidential, and enable multi-factor authentication where provided. Company data must be stored only in approved systems. Suspected phishing, lost devices, unauthorized access, or other security incidents must be reported promptly to the IT service desk. Confidential information must not be shared with unauthorized people."
+    ],
+    "ground_truth": "",
+    "answerable": false,
+    "expected_source": "",
+    "actual_sources": [
+      "performance_policy.txt",
+      "reimbursement_policy.txt",
+      "remote_work_policy.txt",
+      "information_security.txt"
+    ]
+  },
+  {
+    "question": "What is tomorrow's weather in Chennai?",
+    "answer": "I don't have information on that.",
+    "contexts": [],
+    "ground_truth": "",
+    "answerable": false,
+    "expected_source": "",
+    "actual_sources": []
+  }
+]
